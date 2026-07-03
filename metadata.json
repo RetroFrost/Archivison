@@ -1,0 +1,6 @@
+{
+  "name": "Arch3D Studio",
+  "description": "Interactive 3D architectural house planner with a first-person walkthrough simulator and real-time interactive elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
